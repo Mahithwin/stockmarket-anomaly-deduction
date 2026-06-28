@@ -1,0 +1,111 @@
+/* styles/globals.css */
+:root {
+  --bg: #0a0e14;
+  --surface: #111820;
+  --surface2: #18222e;
+  --surface3: #1c2a38;
+  --border: #1e2d3d;
+  --border2: #243648;
+  --teal: #00c9a7;
+  --teal-dim: rgba(0, 201, 167, 0.12);
+  --teal-glow: rgba(0, 201, 167, 0.25);
+  --red: #ff4f6d;
+  --red-dim: rgba(255, 79, 109, 0.1);
+  --amber: #f5a623;
+  --amber-dim: rgba(245, 166, 35, 0.1);
+  --blue: #4da6ff;
+  --text: #c8d8e8;
+  --text-dim: #5a7a96;
+  --text-muted: #3a5570;
+  --text-bright: #e8f4ff;
+  --mono: 'IBM Plex Mono', 'Fira Code', 'Courier New', monospace;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius: 4px;
+  --radius-lg: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#__next {
+  height: 100%;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Utility classes */
+.mono {
+  font-family: var(--mono);
+}
+
+.text-teal { color: var(--teal); }
+.text-red   { color: var(--red); }
+.text-amber { color: var(--amber); }
+.text-dim   { color: var(--text-dim); }
+.text-bright { color: var(--text-bright); }
+
+/* Alert flash animation */
+@keyframes alertFlash {
+  0%   { border-color: var(--red); box-shadow: 0 0 12px rgba(255, 79, 109, 0.4); }
+  50%  { border-color: var(--border); box-shadow: none; }
+  100% { border-color: var(--red); box-shadow: 0 0 12px rgba(255, 79, 109, 0.4); }
+}
+
+.card-alert-flash {
+  animation: alertFlash 0.6s ease 2;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-down {
+  animation: slideDown 0.2s ease forwards;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}

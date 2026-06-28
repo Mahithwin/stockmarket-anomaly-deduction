@@ -1,0 +1,107 @@
+/* components/SymbolCard.module.css */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.3s ease;
+}
+
+.alertBorder {
+  border-color: rgba(255, 79, 109, 0.5);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.headerRight {
+  flex-shrink: 0;
+}
+
+.symbol {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-bright);
+  letter-spacing: 0.06em;
+}
+
+.ltp {
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.pct {
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.waiting {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.ohlc {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-dim);
+}
+
+.ohlc b {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.anomalyBadge {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--red);
+  background: var(--red-dim);
+  padding: 2px 8px;
+  border-radius: 2px;
+  letter-spacing: 0.06em;
+  border: 1px solid rgba(255, 79, 109, 0.3);
+}
+
+.alertReason {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px 10px;
+  background: var(--red-dim);
+  border: 1px solid rgba(255, 79, 109, 0.2);
+  border-radius: var(--radius);
+}
+
+.alertRef {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--red);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.alertText {
+  font-size: 11px;
+  color: var(--text);
+  line-height: 1.4;
+}
